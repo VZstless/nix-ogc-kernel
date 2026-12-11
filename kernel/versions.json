@@ -1,9 +1,9 @@
 {
   "linux-ogc": {
-    "hash": "sha256-6WQHpgRijjpoPZdbqg57ehqGqTm1Fe+Gf47e455VOQ8=",
-    "modDirVersion": "7.3.6",
-    "tag": "v7.3.6-ogc5",
-    "version": "7.3.6-ogc5"
+    "hash": "sha256-epEl0kcDfyjWFaGp84i8slw9CWSg48A4XScYmWuHNQY=",
+    "modDirVersion": "7.3.8",
+    "tag": "v7.3.8-ogc1",
+    "version": "7.3.8-ogc1"
   },
   "linux-ogc-lts": {
     "hash": "sha256-ZFCmKSEKQnBjOcly6CZs3omXV/KG/x1FdKug/NnWDwo=",
