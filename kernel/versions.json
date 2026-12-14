@@ -1,14 +1,14 @@
 {
   "linux-ogc": {
-    "hash": "sha256-dTEyT10pBX7K+NXrbxRh0LGBRVn5t2j27zSspFBpKR4=",
-    "modDirVersion": "7.3.8",
-    "tag": "v7.3.8-ogc2",
-    "version": "7.3.8-ogc2"
+    "hash": "sha256-5+uem7OwTVu7cgHJDmw49Lu5Quw8RtIUcv6+Qqweuug=",
+    "modDirVersion": "6.18.67",
+    "tag": "v6.18.67-lts-ogc1",
+    "version": "6.18.67-lts-ogc1"
   },
   "linux-ogc-lts": {
-    "hash": "sha256-ZFCmKSEKQnBjOcly6CZs3omXV/KG/x1FdKug/NnWDwo=",
-    "modDirVersion": "6.18.64",
-    "rev": "607f5f5d7cd7fa65fd5e532818e31c33add702b1",
-    "version": "6.18.64-lts-ogc1"
+    "hash": "sha256-5+uem7OwTVu7cgHJDmw49Lu5Quw8RtIUcv6+Qqweuug=",
+    "modDirVersion": "6.18.67",
+    "rev": "625f7c2a5df5d8031b67a983a57e4e9b98e217f3",
+    "version": "6.18.67-lts-ogc1"
   }
 }
